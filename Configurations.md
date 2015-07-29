@@ -1,1 +1,1 @@
-* 'this' expression will not be generated. [Reason: [Different Behaviour](https://github.com/itzik-bd/jsfuzzer/wiki/Justification-%7C-'this'-Expression)]
+* 'this' expression will not be generated. [Reason: [Different Behavior](https://github.com/itzik-bd/jsfuzzer/wiki/Justification-%7C-'this'-Expression)]
