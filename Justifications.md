@@ -1,1 +1,0 @@
-### anonymous function can't be genetated as statement
