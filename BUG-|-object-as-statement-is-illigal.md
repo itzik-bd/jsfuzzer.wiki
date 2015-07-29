@@ -1,0 +1,1 @@
+object as statement is illigal
