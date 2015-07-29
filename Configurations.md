@@ -1,1 +1,1 @@
-* 'this' expression will not be generated. [Reason: [Different behavior](https://github.com/itzik-bd/jsfuzzer/wiki/Justifications#anonymous-function-cant-be-genetated-as-statement)]
+* 'this' expression will not be generated. [Reason: [Different Behaviour](https://github.com/itzik-bd/jsfuzzer/wiki/Justification-%7C-'this'-Expression)]
